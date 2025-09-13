@@ -1,0 +1,16 @@
+[
+  {
+    "id": "android_device_id_2",
+    "username": "user2",
+    "password": "pass2",
+    "expiresAt": "2025-11-30",
+    "allowOffline": false
+  },
+{
+    "id": "25cc8543184c3e19",
+    "username": "ash256ug",
+    "password": "ash256ug",
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
+  },
+]
